@@ -1,13 +1,13 @@
-function getLetterGrade(n) {
-    if (n >= 90 && n <= 100) {
+function getLetterGrade(score) {
+    if (score>=90) {
         return "A";
-    } else if (n >= 80 && n <= 89) {
+    } else if (score >= 80) {
         return "B";
-    } else if (n >= 70 && n <= 79) {
+    } else if (score >= 70) {
         return "C";
-    } else if (n >= 60 && n <= 69) {
+    } else if (score >= 60 ) {
         return "D";
-    }else if(n<60){
+    }else if(score<60){
         return"F"
     }
 }
@@ -21,17 +21,17 @@ console.log("Score 55: " + getLetterGrade(55));
 function calculateTax(income,taxStatus){
     if(taxStatus==="single"){
         if(income<=30000){
-            tax=income*0.15
+            return income*0.15
         }else{
-            tax=income*0.2
+          return income*0.2
         }
     }else if(taxStatus==="married"){
         if(income<=50000){
-            tax=income*0.1
+            return income*0.1
         }else{
-            tax=income*0.15
+            return income*0.15
         }
-    }return tax
+}
 }
 
 console.log("Tax for single person earning 25000: " + calculateTax(25000, "single"));
